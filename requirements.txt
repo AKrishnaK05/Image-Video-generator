@@ -1,0 +1,9 @@
+diffusers
+transformers
+accelerate
+gradio==3.48.0
+safetensors
+torch
+numpy
+Pillow
+huggingface-hub
